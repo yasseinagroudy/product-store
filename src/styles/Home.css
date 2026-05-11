@@ -1,0 +1,3 @@
+.hero { background: linear-gradient(135deg, #2e291a, #163e1b); color: white; padding: 100px 20px; text-align: center; }
+.hero h1 { font-size: 3rem; font-weight: bold; }
+.hero p { font-size: 1.2rem; margin: 20px 0; }
